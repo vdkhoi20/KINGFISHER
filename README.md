@@ -4,7 +4,9 @@ Static project page for:
 
 **KINGFISHER: Fast Personalized Visual Autoregressive Generation via Scale-Aware Prompt-Conditioned Scale Decomposition**
 
-Target URL:
+Accepted at **ICLR 2027**.
+
+Project page:
 
 https://vdkhoi20.github.io/KINGFISHER/
 
